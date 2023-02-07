@@ -3,4 +3,4 @@
 Hola mundo
 
 ### Para más informacion
-Escribame Aquí
+[Escribame Aquí](Contact)
